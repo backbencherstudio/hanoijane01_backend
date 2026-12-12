@@ -129,10 +129,10 @@ export class AppExhibitionDataDto {
   @ApiProperty({ example: 'Goffs, Naas, Co. Kildare' })
   location: string;
 
-  @ApiProperty({ example: '2027-01-06T00:00:00.000Z' })
+  @ApiProperty({ example: '2027-01-08T00:00:00.000Z' })
   startedAt: Date;
 
-  @ApiProperty({ example: '2027-01-08T00:00:00.000Z' })
+  @ApiProperty({ example: '2027-01-09T00:00:00.000Z' })
   endedAt: Date;
 
   @ApiProperty({ example: '2026-01-01T00:00:00.000Z' })
@@ -194,10 +194,10 @@ export class AppStandDetailDataDto {
   @ApiProperty({ example: 'Goffs, Naas, Co. Kildare', nullable: true })
   exhibitionLocation: string | null;
 
-  @ApiProperty({ example: '2027-01-06T00:00:00.000Z', nullable: true })
+  @ApiProperty({ example: '2027-01-08T00:00:00.000Z', nullable: true })
   exhibitionStartedAt: Date | null;
 
-  @ApiProperty({ example: '2027-01-08T00:00:00.000Z', nullable: true })
+  @ApiProperty({ example: '2027-01-09T00:00:00.000Z', nullable: true })
   exhibitionEndedAt: Date | null;
 
   @ApiProperty({ example: '2026-01-01T00:00:00.000Z', nullable: true })
@@ -237,10 +237,10 @@ export class AppExhibitionDetailsDataDto {
   @ApiProperty({ example: 'Goffs, Naas, Co. Kildare' })
   location: string;
 
-  @ApiProperty({ example: '2027-01-06T00:00:00.000Z' })
+  @ApiProperty({ example: '2027-01-08T00:00:00.000Z' })
   startedAt: Date;
 
-  @ApiProperty({ example: '2027-01-08T00:00:00.000Z' })
+  @ApiProperty({ example: '2027-01-09T00:00:00.000Z' })
   endedAt: Date;
 
   @ApiProperty({ example: '2026-01-01T00:00:00.000Z' })
