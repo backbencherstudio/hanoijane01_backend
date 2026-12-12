@@ -14,14 +14,14 @@ export class UpdateLatestExhibitionDto {
   title?: string;
 
   @ApiPropertyOptional({
-    example: '2027-01-06T00:00:00.000Z',
+    example: '2027-01-08T00:00:00.000Z',
     description: 'Event Date',
   })
   @IsOptional()
   @IsDateString()
   startedAt?: string;
   @ApiPropertyOptional({
-    example: '2027-02-06T00:00:00.000Z',
+    example: '2027-01-09T00:00:00.000Z',
     description: 'Event End Date',
   })
   @IsOptional()
