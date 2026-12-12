@@ -302,6 +302,11 @@ export class ExhibitionSeedCommand extends CommandRunner {
   async seedExhibition() {
     console.log('Starting Exhibition Seeding/Updating process...');
 
+    const eventDates = {
+      startedAt: new Date('2027-01-08T00:00:00Z'),
+      endedAt: new Date('2027-01-09T00:00:00Z'),
+    };
+
     try {
       await this.prisma.$transaction(async (tx) => {
         // 1. Find or create active exhibition
@@ -318,8 +323,7 @@ export class ExhibitionSeedCommand extends CommandRunner {
               slug: 'itba-expo-next-100',
               description: 'The premier industry exhibition event.',
               location: 'Goffs, Naas, Co. Kildare',
-              startedAt: new Date('2027-01-06T00:00:00Z'),
-              endedAt: new Date('2027-01-08T00:00:00Z'),
+              ...eventDates,
               bookingStatedAt: new Date('2026-01-01T00:00:00Z'),
               bookingEndedAt: new Date('2026-12-06T00:00:00Z'),
             },
@@ -331,7 +335,7 @@ export class ExhibitionSeedCommand extends CommandRunner {
             data: {
               title: 'ITBA EXPO The NEXT 100',
               location: 'Goffs, Naas, Co. Kildare',
-              startedAt: new Date('2027-01-06T00:00:00Z'),
+              ...eventDates,
               bookingEndedAt: new Date('2026-12-06T00:00:00Z'),
             },
           });
